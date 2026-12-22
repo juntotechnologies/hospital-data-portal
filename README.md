@@ -72,4 +72,4 @@ Use the following credentials to log in:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
