@@ -72,4 +72,4 @@ Use the following credentials to log in:
 
 ## License
 
-Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+Code: [MIT + No Capture (MITNC-1.1)](LICENSE).
